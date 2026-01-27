@@ -39,5 +39,6 @@ case 1:
   monthname="Dekabr";
   break
 }
-document.getElementById("massage").innerHTML = `Siz ${monthname} oyda tug'ilgansiz`;
+let yil = Number(document.getElementById("yil").value);
+document.getElementById("massage").innerHTML = `Siz ${yil}-yil ${monthname} oyda tug'ilgansiz`;
 }
